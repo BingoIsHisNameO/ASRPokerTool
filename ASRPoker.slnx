@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="ASRPoker.vcxproj" />
+  <Project Path="ASRPoker.vcxproj" Id="9aff4509-7d4e-49d8-b11e-5a0757facc87" />
 </Solution>
